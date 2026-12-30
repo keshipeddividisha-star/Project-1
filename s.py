@@ -1,10 +1,3 @@
-# =============================================================================
-#  CodeAlpha ML Internship — Task 1: Credit Scoring Model
-#  Author  : [Your Name]
-#  Program : Machine Learning Internship — CodeAlpha
-#  Desc    : Predict creditworthiness using classification algorithms
-# =============================================================================
-
 # ── IMPORTS ──────────────────────────────────────────────────────────────────
 import numpy as np
 import pandas as pd
