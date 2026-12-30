@@ -54,6 +54,3 @@ python credit_scoring_model.py
 ## Output
 - credit_scoring_results.png — 9-panel visualization dashboard
 - Terminal output with full evaluation report
-
-## Internship
-CodeAlpha Machine Learning Internship
