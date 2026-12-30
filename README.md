@@ -1,6 +1,6 @@
 # Project-1
-Credit Scoring Model to predict loan defaulters using Logistic Regression, Decision Tree and Random Forest — CodeAlpha ML Internship Task 1
-# Credit Scoring Model — CodeAlpha ML Internship Task 1
+Credit Scoring Model to predict loan defaulters using Logistic Regression, Decision Tree and Random Forest — Task 1
+# Credit Scoring Model — Task 1
 
 ## Overview
 An end-to-end Credit Scoring System that predicts an individual's 
